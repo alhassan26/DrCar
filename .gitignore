@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Local environment files (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Runtime data and local database backups
+backend/uploads/
+backend/logs/
+backend/backup/*
+!backend/backup/README.md
+
+# Play Store / Firebase client config (never commit real files)
+frontend/google-service-account.json
+google-service-account.json
+google-services.json
+
+# Generated build output
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
